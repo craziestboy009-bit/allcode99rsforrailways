@@ -1,0 +1,17 @@
+services:
+  bot:
+    build: .
+    restart: always
+    env_file: .env
+    environment:
+      DATABASE_NAME: /data/database.db
+    volumes:
+      - bot-data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  bot-data:
