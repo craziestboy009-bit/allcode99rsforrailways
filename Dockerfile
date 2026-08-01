@@ -12,6 +12,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY selling_bot.py .
 
 RUN mkdir -p /data
-VOLUME ["/data"]
+#VOLUME ["/data"]
 
 CMD ["python", "-u", "selling_bot.py"]
